@@ -6,10 +6,10 @@
     "BaseCost": 100,
     "KarmaType": "Good",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Fog": {
     "DefName": "Fog",
@@ -18,10 +18,10 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Rain": {
     "DefName": "Rain",
@@ -30,10 +30,10 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "DryThunderstorm": {
     "DefName": "DryThunderstorm",
@@ -42,10 +42,10 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "RainyThunderstorm": {
     "DefName": "RainyThunderstorm",
@@ -54,10 +54,10 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "FoggyRain": {
     "DefName": "FoggyRain",
@@ -66,10 +66,10 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "SnowHard": {
     "DefName": "SnowHard",
@@ -78,10 +78,10 @@
     "BaseCost": 200,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "SnowGentle": {
     "DefName": "SnowGentle",
@@ -90,10 +90,22 @@
     "BaseCost": 200,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
+  },
+  "BloodRain": {
+    "DefName": "BloodRain",
+    "Label": "blood rain",
+    "Description": "Anyone exposed to the blood rain for long enough will be driven into a berserk rage. Certain traits and psychic sensitivity influence the berserk effect.",
+    "BaseCost": 600,
+    "KarmaType": "Doom",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Anomaly",
+    "modactive": false,
+    "Version": 2
   },
   "Windy": {
     "DefName": "Windy",
@@ -102,10 +114,10 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "ToxRain": {
     "DefName": "ToxRain",
@@ -114,10 +126,10 @@
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Sandstorm": {
     "DefName": "Sandstorm",
@@ -126,10 +138,10 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "BlindFog": {
     "DefName": "BlindFog",
@@ -138,10 +150,10 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Overcast": {
     "DefName": "Overcast",
@@ -150,10 +162,10 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Blizzard": {
     "DefName": "Blizzard",
@@ -162,10 +174,10 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "TorrentialRain": {
     "DefName": "TorrentialRain",
@@ -174,58 +186,142 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
-  "GravTide_DeepWater": {
-    "DefName": "GravTide_DeepWater",
-    "Label": "deep water",
-    "Description": "No sunlight reaches this far below the surface.",
+  "RG_Windy": {
+    "DefName": "RG_Windy",
+    "Label": "Breezy ",
+    "Description": "Consistent wind that reduces ranged weapon accuracy.",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
     "Enabled": false,
-    "ModSource": "GravTide",
-    "modactive": true,
-    "Version": 1
+    "ModSource": "ReGrowth 2",
+    "modactive": false,
+    "Version": 2
   },
-  "VPE_RadioactiveFog": {
-    "DefName": "VPE_RadioactiveFog",
-    "Label": "radioactive fog",
-    "Description": "A Nuclear reactor's meltdown has freed a cloud of radioactive material. This fog will hinder ranged attacks until it dissipates.",
+  "RG_Drizzle": {
+    "DefName": "RG_Drizzle",
+    "Label": "drizzle",
+    "Description": "Very light but prominent rain which slightly reduces ranged weapon accuracy and movement speed.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "ReGrowth 2",
+    "modactive": false,
+    "Version": 2
+  },
+  "RG_FogStorm": {
+    "DefName": "RG_FogStorm",
+    "Label": "fog storm",
+    "Description": "Rolling fog and heavy wind reduce the accuracy of ranged weapons.",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "ReGrowth 2",
+    "modactive": false,
+    "Version": 2
+  },
+  "RG_FoggySnow": {
+    "DefName": "RG_FoggySnow",
+    "Label": "foggy snow",
+    "Description": "Heavy snow with fog that reduces ranged weapon accuracy, extinguishes fires and reduces movement speed.",
+    "BaseCost": 200,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "ReGrowth 2",
+    "modactive": false,
+    "Version": 2
+  },
+  "VEE_FertileRains": {
+    "DefName": "VEE_FertileRains",
+    "Label": "fertile rain",
+    "Description": "Unusually nutrient-rich rainfall is sweeping across the region, boosting plant growth for its duration.",
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
     "Enabled": false,
-    "ModSource": "Vanilla Furniture Expanded - Power",
-    "modactive": true,
-    "Version": 1
+    "ModSource": "Vanilla Landmarks Expanded",
+    "modactive": false,
+    "Version": 2
   },
-  "VGE_DustCloud": {
-    "DefName": "VGE_DustCloud",
-    "Label": "dust cloud",
-    "Description": "A dense cosmic dust cloud has drifted across your sector, shrouding your gravship in particulate haze. Visibility is almost zero, and targeting systems are struggling to lock onto anything. The dust will eventually clear as the cloud drifts away.",
+  "VEE_DustStorm": {
+    "DefName": "VEE_DustStorm",
+    "Label": "dust storm",
+    "Description": "A choking wall of wind-driven dust sweeps across the land, reducing visibility, slowing movement, and scouring anything left exposed.",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Landmarks Expanded",
+    "modactive": false,
+    "Version": 2
+  },
+  "RG_BoilingDrizzle": {
+    "DefName": "RG_BoilingDrizzle",
+    "Label": "boiling drizzle",
+    "Description": "Very fine but prominent boiling rain which makes people and animals suffer from light burn damage, slightly reduces ranged weapon accuracy and movement speed.",
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
     "Enabled": false,
-    "ModSource": "Vanilla Gravship Expanded - Chapter 1",
-    "modactive": true,
-    "Version": 1
+    "ModSource": "ReGrowth: Boiling",
+    "modactive": false,
+    "Version": 2
   },
-  "VGE_ToxicDustCloud": {
-    "DefName": "VGE_ToxicDustCloud",
-    "Label": "toxic dust cloud",
-    "Description": "A drifting cloud of highly toxic cosmic dust has enveloped your gravship. Microscopic particulates are seeping into every exposed space, corroding surfaces and poisoning the crew.",
-    "BaseCost": 600,
-    "KarmaType": "Doom",
+  "RG_BoilingRain": {
+    "DefName": "RG_BoilingRain",
+    "Label": "boiling rain",
+    "Description": "Boiling Rain makes people and animals suffer from burn damage, reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
     "EventCap": 3,
     "Enabled": false,
-    "ModSource": "Vanilla Gravship Expanded - Chapter 1",
-    "modactive": true,
-    "Version": 1
+    "ModSource": "ReGrowth: Boiling",
+    "modactive": false,
+    "Version": 2
+  },
+  "RG_BoilingFoggyRain": {
+    "DefName": "RG_BoilingFoggyRain",
+    "Label": "foggy boiling rain",
+    "Description": "Deals burn damage to people and animals and reduces accuracy and movement speed.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "ReGrowth: Boiling",
+    "modactive": false,
+    "Version": 2
+  },
+  "RG_BoilingRainyThunderstorm": {
+    "DefName": "RG_BoilingRainyThunderstorm",
+    "Label": "boiling thunderstorm",
+    "Description": "The lightning will start fires, but the boiling rain will put them out. The boiling rain also deals burn damage to people and animals and reduces movement speed and shooting accuracy.",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "ReGrowth: Boiling",
+    "modactive": false,
+    "Version": 2
+  },
+  "AM_Facilities": {
+    "DefName": "AM_Facilities",
+    "Label": "facilities",
+    "Description": "There is no weather in facilities.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Ancient urban ruins",
+    "modactive": false,
+    "Version": 2
   },
   "VPE_Hurricane": {
     "DefName": "VPE_Hurricane",
@@ -236,8 +332,332 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Psycasts Expanded",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_ReddishRain": {
+    "DefName": "AB_ReddishRain",
+    "Label": "reddish rain",
+    "Description": "Periodic blooms of airborne red algae cause rain to fall in unsettling shades of pink and crimson, as though the skies themselves were bleeding.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_RedFog": {
+    "DefName": "AB_RedFog",
+    "Label": "red fog",
+    "Description": "A sickening red fog that reduces the accuracy of ranged weapons.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_VolcanicAsh": {
+    "DefName": "AB_VolcanicAsh",
+    "Label": "volcanic ash",
+    "Description": "A mixture of rock, mineral, and glass particles expelled from a volcano during a volcanic eruption. This creates a thick atmospheric layer that reduces ranged accuracy.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_VolcanicAshRain": {
+    "DefName": "AB_VolcanicAshRain",
+    "Label": "volcanic ash with rain",
+    "Description": "A mixture of rock, mineral, and glass particles expelled from a volcano during a volcanic eruption, precipitating with rain. This creates a thick atmospheric layer that reduces ranged accuracy.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_ForsakenNight": {
+    "DefName": "AB_ForsakenNight",
+    "Label": "forsaken fog",
+    "Description": "A preternatural darkness that seeps into your very soul. Even during the \"day\" brightness will be very low, so lighting is going to be absolutely essential. Nights are going to be REALLY dark.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_ForsakenRainyNight": {
+    "DefName": "AB_ForsakenRainyNight",
+    "Label": "forsaken rain",
+    "Description": "A preternatural darkness that seeps into your very soul. A freezing rain of supercooled water has started to drop from the darkened sky.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_ForsakenThunderstorm": {
+    "DefName": "AB_ForsakenThunderstorm",
+    "Label": "forsaken thunderstorm",
+    "Description": "A preternatural darkness that seeps into your very soul. Now with a dry thunderstorm! Isn't it great?",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_AcidRainWeather": {
+    "DefName": "AB_AcidRainWeather",
+    "Label": "acid rain",
+    "Description": "Toxic gas emissions from nearby volcanically active calderas are precipitating in the form of dangerous acid rain. Acid rain has an adverse impact on flora and fauna, killing insect and aquatic life-forms as well as having impacts on human health. Acid rain reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_PetalStorms": {
+    "DefName": "AB_PetalStorms",
+    "Label": "petal storm",
+    "Description": "A flurry of flower petals that improves mood but reduces visibility.",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_ForsakenNight_Alternate": {
+    "DefName": "AB_ForsakenNight_Alternate",
+    "Label": "forsaken fog",
+    "Description": "A preternatural darkness that seeps into your very soul. Even during the \"day\" brightness will be very low, so lighting is going to be absolutely essential. Nights are going to be REALLY dark.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_ForsakenRainyNight_Alternate": {
+    "DefName": "AB_ForsakenRainyNight_Alternate",
+    "Label": "forsaken rain",
+    "Description": "A preternatural darkness that seeps into your very soul. A freezing rain of supercooled water has started to drop from the darkened sky.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "AB_ForsakenThunderstorm_Alternate": {
+    "DefName": "AB_ForsakenThunderstorm_Alternate",
+    "Label": "forsaken thunderstorm",
+    "Description": "A preternatural darkness that seeps into your very soul. Now with a dry thunderstorm! Isn't it great?",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Alpha Biomes",
+    "modactive": false,
+    "Version": 2
+  },
+  "VPE_RadioactiveFog": {
+    "DefName": "VPE_RadioactiveFog",
+    "Label": "radioactive fog",
+    "Description": "A Nuclear reactor's meltdown has freed a cloud of radioactive material. This fog will hinder ranged attacks until it dissipates.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Furniture Expanded - Power",
+    "modactive": false,
+    "Version": 2
+  },
+  "VGE_DustCloud": {
+    "DefName": "VGE_DustCloud",
+    "Label": "dust cloud",
+    "Description": "A dense cosmic dust cloud has drifted across your sector, shrouding your gravship in particulate haze. Visibility is almost zero, and targeting systems are struggling to lock onto anything. The dust will eventually clear as the cloud drifts away.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Gravship Expanded - Chapter 1",
+    "modactive": false,
+    "Version": 2
+  },
+  "VGE_ToxicDustCloud": {
+    "DefName": "VGE_ToxicDustCloud",
+    "Label": "toxic dust cloud",
+    "Description": "A drifting cloud of highly toxic cosmic dust has enveloped your gravship. Microscopic particulates are seeping into every exposed space, corroding surfaces and poisoning the crew.",
+    "BaseCost": 600,
+    "KarmaType": "Doom",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Gravship Expanded - Chapter 1",
+    "modactive": false,
+    "Version": 2
+  },
+  "VMF_Indoor": {
+    "DefName": "VMF_Indoor",
+    "Label": "indoor",
+    "Description": "No weather.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vehicle Map Framework",
+    "modactive": false,
+    "Version": 2
+  },
+  "VEE_Whiteout": {
+    "DefName": "VEE_Whiteout",
+    "Label": "whiteout",
+    "Description": "Heavy, chilling snow that severely reduces the accuracy of ranged weapons, extinguishes fire and slows people down.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": false,
+    "Version": 2
+  },
+  "VEE_Swelter": {
+    "DefName": "VEE_Swelter",
+    "Label": "swelter",
+    "Description": "An unnatural, oppressive heat.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": false,
+    "Version": 2
+  },
+  "VEE_Inferno": {
+    "DefName": "VEE_Inferno",
+    "Label": "inferno",
+    "Description": "A catastrophic, unnatural, oppressive heat.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": false,
+    "Version": 2
+  },
+  "VEE_PsychicRain": {
+    "DefName": "VEE_PsychicRain",
+    "Label": "psychic rain",
+    "Description": "A seemingly supernatural rain that alters the very composition of time. Any person or creature not under a roof will age significantly faster.",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": false,
+    "Version": 2
+  },
+  "VEE_LongNight": {
+    "DefName": "VEE_LongNight",
+    "Label": "long night",
+    "Description": "A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Vanilla Events Expanded",
+    "modactive": false,
+    "Version": 2
+  },
+  "DeltaStreamSTNL": {
+    "DefName": "DeltaStreamSTNL",
+    "Label": "Delta Stream",
+    "Description": "A large tornado in the sky, strong enough to overpower other weather conditions, wind speed is increased massively.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Aeromancer",
+    "modactive": false,
+    "Version": 2
+  },
+  "TorrentialRainSTNL": {
+    "DefName": "TorrentialRainSTNL",
+    "Label": "torrential rain",
+    "Description": "Torrential rain causes flooding. It also reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Hydromancer",
+    "modactive": false,
+    "Version": 2
+  },
+  "VPE_Firestorm_Weather_STNL": {
+    "DefName": "VPE_Firestorm_Weather_STNL",
+    "Label": "Firestorm",
+    "Description": "A scorching heat is affecting the area, unroofed items and structures will periodically catch on fire.",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Pyromancer",
+    "modactive": false,
+    "Version": 2
+  },
+  "VPE_NoctisApocalypsisSTNL": {
+    "DefName": "VPE_NoctisApocalypsisSTNL",
+    "Label": "Night of the apocalypse",
+    "Description": "There is no natural light in the world.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Luminis",
+    "modactive": false,
+    "Version": 2
+  },
+  "VPE_EternalNightSTNL": {
+    "DefName": "VPE_EternalNightSTNL",
+    "Label": "Photophagic eclipse",
+    "Description": "Photophagic mechanites are preventing sunlight from reaching the planet.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Luminis",
+    "modactive": false,
+    "Version": 2
+  },
+  "SandWorm_AbnormalSandstorm": {
+    "DefName": "SandWorm_AbnormalSandstorm",
+    "Label": "abnormal sandstorm",
+    "Description": "The sky turns a sickly ocher as violent winds drive sand across the entire map.",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "LEVIATHANS:SANDWORM",
+    "modactive": false,
+    "Version": 2
   },
   "VPEH_Bloodstorm": {
     "DefName": "VPEH_Bloodstorm",
@@ -248,7 +668,19 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Psycasts Expanded - Hemosage",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
+  },
+  "Sinnamon_Windy": {
+    "DefName": "Sinnamon_Windy",
+    "Label": "whirlwind",
+    "Description": "Wind is increasing the wind turbine output.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "More Ritual Rewards",
+    "modactive": false,
+    "Version": 2
   }
 }

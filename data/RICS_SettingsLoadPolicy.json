@@ -1,4 +1,4 @@
 {
   "preferJsonOnLoad": false,
-  "protectLatestBackup": false
+  "protectLatestBackup": true
 }

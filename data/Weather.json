@@ -6,9 +6,9 @@
     "BaseCost": 100,
     "KarmaType": "Good",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Core",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "Fog": {
@@ -18,9 +18,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Core",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "Rain": {
@@ -30,9 +30,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Core",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "DryThunderstorm": {
@@ -42,9 +42,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Core",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "RainyThunderstorm": {
@@ -54,9 +54,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Core",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "FoggyRain": {
@@ -66,9 +66,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Core",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "SnowHard": {
@@ -78,9 +78,9 @@
     "BaseCost": 200,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Core",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "SnowGentle": {
@@ -90,9 +90,9 @@
     "BaseCost": 200,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Core",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "BloodRain": {
@@ -102,9 +102,9 @@
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Anomaly",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "Windy": {
@@ -114,9 +114,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "ToxRain": {
@@ -126,9 +126,9 @@
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "Sandstorm": {
@@ -138,9 +138,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "BlindFog": {
@@ -150,9 +150,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "Overcast": {
@@ -162,9 +162,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "Blizzard": {
@@ -174,9 +174,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "TorrentialRain": {
@@ -186,9 +186,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "RG_Windy": {
@@ -198,9 +198,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "ReGrowth 2",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "RG_Drizzle": {
@@ -210,9 +210,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "ReGrowth 2",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "RG_FogStorm": {
@@ -222,9 +222,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "ReGrowth 2",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "RG_FoggySnow": {
@@ -234,9 +234,9 @@
     "BaseCost": 200,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "ReGrowth 2",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VEE_FertileRains": {
@@ -246,9 +246,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Landmarks Expanded",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VEE_DustStorm": {
@@ -258,9 +258,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Landmarks Expanded",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "RG_BoilingDrizzle": {
@@ -270,9 +270,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "ReGrowth: Boiling",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "RG_BoilingRain": {
@@ -282,9 +282,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "ReGrowth: Boiling",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "RG_BoilingFoggyRain": {
@@ -294,9 +294,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "ReGrowth: Boiling",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "RG_BoilingRainyThunderstorm": {
@@ -306,9 +306,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "ReGrowth: Boiling",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AM_Facilities": {
@@ -318,9 +318,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Ancient urban ruins",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VPE_Hurricane": {
@@ -330,9 +330,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Psycasts Expanded",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_ReddishRain": {
@@ -342,9 +342,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_RedFog": {
@@ -354,9 +354,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_VolcanicAsh": {
@@ -366,9 +366,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_VolcanicAshRain": {
@@ -378,9 +378,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_ForsakenNight": {
@@ -390,9 +390,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_ForsakenRainyNight": {
@@ -402,9 +402,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_ForsakenThunderstorm": {
@@ -414,9 +414,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_AcidRainWeather": {
@@ -426,9 +426,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_PetalStorms": {
@@ -438,9 +438,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_ForsakenNight_Alternate": {
@@ -450,9 +450,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_ForsakenRainyNight_Alternate": {
@@ -462,9 +462,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "AB_ForsakenThunderstorm_Alternate": {
@@ -474,9 +474,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Alpha Biomes",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VPE_RadioactiveFog": {
@@ -486,9 +486,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Furniture Expanded - Power",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VGE_DustCloud": {
@@ -498,9 +498,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Gravship Expanded - Chapter 1",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VGE_ToxicDustCloud": {
@@ -510,9 +510,9 @@
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Gravship Expanded - Chapter 1",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VMF_Indoor": {
@@ -522,9 +522,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vehicle Map Framework",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VEE_Whiteout": {
@@ -534,9 +534,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VEE_Swelter": {
@@ -546,9 +546,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VEE_Inferno": {
@@ -558,9 +558,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VEE_PsychicRain": {
@@ -570,9 +570,9 @@
     "BaseCost": 150,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VEE_LongNight": {
@@ -582,9 +582,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "DeltaStreamSTNL": {
@@ -594,9 +594,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "VPE - Aeromancer",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "TorrentialRainSTNL": {
@@ -606,9 +606,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "VPE - Hydromancer",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VPE_Firestorm_Weather_STNL": {
@@ -618,9 +618,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "VPE - Pyromancer",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VPE_NoctisApocalypsisSTNL": {
@@ -630,9 +630,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "VPE - Luminis",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VPE_EternalNightSTNL": {
@@ -642,9 +642,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "VPE - Luminis",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "SandWorm_AbnormalSandstorm": {
@@ -654,9 +654,9 @@
     "BaseCost": 300,
     "KarmaType": "Bad",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "LEVIATHANS:SANDWORM",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "VPEH_Bloodstorm": {
@@ -666,9 +666,9 @@
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "Vanilla Psycasts Expanded - Hemosage",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   },
   "Sinnamon_Windy": {
@@ -678,9 +678,9 @@
     "BaseCost": 175,
     "KarmaType": "Neutral",
     "EventCap": 3,
-    "Enabled": false,
+    "Enabled": true,
     "ModSource": "More Ritual Rewards",
-    "modactive": false,
+    "modactive": true,
     "Version": 2
   }
 }

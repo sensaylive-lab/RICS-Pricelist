@@ -682,5 +682,29 @@
     "ModSource": "More Ritual Rewards",
     "modactive": true,
     "Version": 2
+  },
+  "RA_Downpour": {
+    "DefName": "RA_Downpour",
+    "Label": "amethyst night",
+    "Description": "When you look up into the sky, you will see that the sun and the moon have become a giant amethyst, which is tilting rain down through the cracks. \n\nYou know she's watching you.",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Ratkin Anomaly+",
+    "modactive": true,
+    "Version": 2
+  },
+  "OAGene_SnowExtreme": {
+    "DefName": "OAGene_SnowExtreme",
+    "Label": "Extreme snowstorm",
+    "Description": "Extreme snowstorm and extremely poor visibility make it unwise to go out in such weather.",
+    "BaseCost": 200,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "[OA]Ratkin Gene Expand",
+    "modactive": true,
+    "Version": 2
   }
 }

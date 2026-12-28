@@ -11161,7 +11161,7 @@
   },
   "Milian_Race": {
     "DisplayName": "milian",
-    "Enabled": true,
+    "Enabled": false,
     "ModActive": true,
     "BasePrice": 2500,
     "MinAge": 16,
@@ -11255,7 +11255,9 @@
       "GS_Kabouter": 2500.0,
       "GS_Hozen": 2500.0,
       "GS_Goliann": 2500.0,
-      "GS_Geist": 3750.0
+      "GS_Geist": 3750.0,
+      "MiliraXenotype": 2500.0,
+      "GOA_HybridAngel_Xenotype": 2500.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -11338,7 +11340,9 @@
       "GS_Kabouter": false,
       "GS_Hozen": false,
       "GS_Goliann": false,
-      "GS_Geist": false
+      "GS_Geist": false,
+      "MiliraXenotype": true,
+      "GOA_HybridAngel_Xenotype": true
     }
   },
   "Milira_Race": {
@@ -11437,7 +11441,9 @@
       "GS_Kabouter": 5500.0,
       "GS_Hozen": 5500.0,
       "GS_Goliann": 5500.0,
-      "GS_Geist": 8250.0
+      "GS_Geist": 8250.0,
+      "MiliraXenotype": 5500.0,
+      "GOA_HybridAngel_Xenotype": 5500.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -11520,12 +11526,14 @@
       "GS_Kabouter": false,
       "GS_Hozen": false,
       "GS_Goliann": false,
-      "GS_Geist": false
+      "GS_Geist": false,
+      "MiliraXenotype": true,
+      "GOA_HybridAngel_Xenotype": true
     }
   },
   "GO_HumanizedMilian_Female": {
     "DisplayName": "milian",
-    "Enabled": true,
+    "Enabled": false,
     "ModActive": true,
     "BasePrice": 2500,
     "MinAge": 16,
@@ -11713,7 +11721,7 @@
   },
   "GO_HumanizedMilian_Genderless": {
     "DisplayName": "milian",
-    "Enabled": true,
+    "Enabled": false,
     "ModActive": true,
     "BasePrice": 2500,
     "MinAge": 16,

@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-26T22:12:37.3446446Z",
-  "totalActiveMods": 1626,
+  "exportedAt": "2026-12-28T22:24:51.0964912Z",
+  "totalActiveMods": 1634,
   "mods": [
     {
       "author": "Morton",
@@ -225,6 +225,12 @@
       "version": null
     },
     {
+      "author": "Kaetie",
+      "name": "[KT] Drop Pod Retexture",
+      "steamId": "3862860067",
+      "version": null
+    },
+    {
       "author": "Luca",
       "name": "[LC] Collector Ideology",
       "steamId": "3535706184",
@@ -252,7 +258,7 @@
       "author": "Lazy Friday Studio",
       "name": "[LFS] UI Rethemed - Colonist Card",
       "steamId": "3828206639",
-      "version": "1.19.1"
+      "version": "1.20.0"
     },
     {
       "author": "Lazy Friday Studio",
@@ -264,13 +270,19 @@
       "author": "Lazy Friday Studio",
       "name": "[LFS] UI Rethemed - Core",
       "steamId": "3832843406",
-      "version": "1.47.0"
+      "version": "1.50.0"
     },
     {
       "author": "Lazy Friday Studio",
       "name": "[LFS] UI Rethemed - Factions",
       "steamId": "3832850311",
       "version": "1.4.0"
+    },
+    {
+      "author": "Lazy Friday Studio",
+      "name": "[LFS] UI Rethemed - Gizmos",
+      "steamId": "3864299640",
+      "version": "1.9.0"
     },
     {
       "author": "Lazy Friday Studio",
@@ -288,7 +300,7 @@
       "author": "Lazy Friday Studio",
       "name": "[LFS] UI Rethemed - Info Card",
       "steamId": "3843294270",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "author": "Lazy Friday Studio",
@@ -336,7 +348,7 @@
       "author": "Lazy Friday Studio",
       "name": "[LFS] UI Rethemed - Relationships",
       "steamId": "3840876824",
-      "version": "1.1.1"
+      "version": "1.1.2"
     },
     {
       "author": "Lazy Friday Studio",
@@ -1131,6 +1143,12 @@
       "version": null
     },
     {
+      "author": "Ariandel",
+      "name": "Ariandel Library",
+      "steamId": "3665997350",
+      "version": null
+    },
+    {
       "author": "IcyCheeseCake",
       "name": "Arsenal - Orbital Security",
       "steamId": "3688808936",
@@ -1158,7 +1176,7 @@
       "author": "astryl",
       "name": "As above, So below II",
       "steamId": "3776015553",
-      "version": "3.0.3"
+      "version": "3.2.0"
     },
     {
       "author": "Neronix17",
@@ -1296,7 +1314,7 @@
       "author": "_baseplate",
       "name": "Backstory Library",
       "steamId": "3862213263",
-      "version": null
+      "version": "2.0"
     },
     {
       "author": "Neceros",
@@ -1626,7 +1644,7 @@
       "author": "_baseplate",
       "name": "Biotech Library",
       "steamId": "3862334260",
-      "version": null
+      "version": "2.0"
     },
     {
       "author": "Elseud,  Sir Van",
@@ -2838,7 +2856,7 @@
       "author": "_baseplate",
       "name": "Event Library",
       "steamId": "3862755772",
-      "version": null
+      "version": "2.0"
     },
     {
       "author": "Dvdyyz",
@@ -3684,7 +3702,7 @@
       "author": "Sam Hunt",
       "name": "Hemophage Warcasket",
       "steamId": "3844425399",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "author": "BigTortoise",
@@ -3780,7 +3798,7 @@
       "author": "OELS",
       "name": "Hull Style: NANAME Walls",
       "steamId": "3543791340",
-      "version": "1.7.20"
+      "version": "1.7.26"
     },
     {
       "author": "FLASHPOINT55",
@@ -4284,7 +4302,7 @@
       "author": "_baseplate",
       "name": "Library Core Framework",
       "steamId": "3862212878",
-      "version": null
+      "version": "2.0"
     },
     {
       "author": "DanceNinja",
@@ -4773,10 +4791,22 @@
       "version": null
     },
     {
+      "author": "Ariandel",
+      "name": "Milira Faction: Milira Imperium",
+      "steamId": "3588393755",
+      "version": null
+    },
+    {
       "author": "Sugarcube",
       "name": "Milira Halo Color Picker",
       "steamId": "3840759622",
       "version": "1.0.0"
+    },
+    {
+      "author": "Pakerwot",
+      "name": "Milira Imperium: Golden Feather Special Recruit Restore",
+      "steamId": "3864168999",
+      "version": null
     },
     {
       "author": "Affondatore",
@@ -4831,6 +4861,12 @@
       "name": "Milira: Vanilla Apparel",
       "steamId": "3854846702",
       "version": "0.1.2"
+    },
+    {
+      "author": "sleepycot",
+      "name": "Milira:Wings of Democracy",
+      "steamId": "3626456960",
+      "version": null
     },
     {
       "author": "LUNARTIKA",
@@ -4890,7 +4926,7 @@
       "author": "Astryl",
       "name": "Modern Empire Tab",
       "steamId": "3748548815",
-      "version": null
+      "version": "1.0.0"
     },
     {
       "author": "ferny",
@@ -5160,7 +5196,7 @@
       "author": "astryl",
       "name": "Natural World",
       "steamId": "3860039201",
-      "version": "1.4.1"
+      "version": "1.4.2"
     },
     {
       "author": "NekoNekoo",
@@ -5538,7 +5574,7 @@
       "author": "Sam Hunt",
       "name": "Overlord Warcasket",
       "steamId": "3841078351",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "author": "Peppsen",
@@ -6453,6 +6489,12 @@
       "version": null
     },
     {
+      "author": "星守云凌_NEBULA",
+      "name": "Regent Queen 1.7 Compatibility Fix",
+      "steamId": "3864285383",
+      "version": "1.1.0"
+    },
+    {
       "author": "Helixien",
       "name": "ReGrowth 2",
       "steamId": "2260097569",
@@ -7119,6 +7161,12 @@
       "version": null
     },
     {
+      "author": "Sen Say",
+      "name": "Sensite",
+      "steamId": null,
+      "version": null
+    },
+    {
       "author": "AUTOMATIC",
       "name": "Set Owner for Prisoner Beds",
       "steamId": "2053931388",
@@ -7494,7 +7542,7 @@
       "author": "SQUISHY",
       "name": "SQUISHY Ranged",
       "steamId": "3833016652",
-      "version": "1.3.2"
+      "version": "1.3.3"
     },
     {
       "author": "FluffyTowels",
@@ -7986,7 +8034,7 @@
       "author": "_baseplate",
       "name": "Trait Library",
       "steamId": "3861589277",
-      "version": null
+      "version": "2.0"
     },
     {
       "author": "Mighty Panther III",
@@ -9138,7 +9186,7 @@
       "author": "CH4AcKO3",
       "name": "Vehicle Physics",
       "steamId": null,
-      "version": "1.3.3"
+      "version": "1.3.5"
     },
     {
       "author": "生吃螃蟹要吐壳",
